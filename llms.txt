@@ -1,0 +1,19 @@
+# python-media-sms-suppression
+
+> Typed Python example that decides creator media SMS delivery from job state and suppression data.
+
+## What this repository proves
+
+User outcome: A readable typed decision boundary for suppressing creator SMS delivery before a provider call.
+Use case: media-sms-suppression
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `from src.media_sms import`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: see README.md
+Verification sources: `tests/__init__.py`, `tests/test_media_sms.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
